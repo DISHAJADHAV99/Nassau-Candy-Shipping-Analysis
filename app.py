@@ -12,7 +12,7 @@ st.set_page_config(
 # Load dataset
 @st.cache_data
 def load_data():
-    df = pd.read_csv("data/nassau_candy_streamlit_data.csv")
+    df = pd.read_csv("nassau_candy_streamlit_data.csv")
     df["Order Date"] = pd.to_datetime(df["Order Date"])
     df["Ship Date"] = pd.to_datetime(df["Ship Date"])
     return df
